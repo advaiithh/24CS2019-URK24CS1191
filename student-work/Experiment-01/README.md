@@ -54,3 +54,29 @@ Register Number: URK24CS1191
 
 Git operations were successfully performed.
 
+
+
+
+
+\## Feature Update
+
+
+
+This content was added using a separate Git branch.
+
+
+
+Branch Name: feature-update
+
+
+
+Purpose: To demonstrate Git branching.
+
+
+
+Updated By: Advaith V
+
+
+
+Register Number: URK24CS1191
+
